@@ -17,12 +17,12 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Architecture
 
-![Diagram]([[hotosm/osm-export-tool2/master/images/architecture.png]])
+![Diagram]([[https://github.com/hotosm/osm-export-tool2.wiki.git/master/images/architecture.png]])
 
 ## Timeline
 
-![Timeline 1]([[hotosm/osm-export-tool2/master/images/timeline_revised.png]])
-![Timeline 2]([[hotosm/osm-export-tool2/master/images/timeline_revised2.png]])
+![Timeline 1]([[https://github.com/hotosm/osm-export-tool2.wiki.git/master/images/timeline_revised.png]])
+![Timeline 2]([[https://github.com/hotosm/osm-export-tool2.wiki.git/master/images/timeline_revised2.png]])
 
 ## Update Reports
 
