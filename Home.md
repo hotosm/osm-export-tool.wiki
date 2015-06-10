@@ -7,8 +7,9 @@ There have been many requests from the community for improved downloading of Ope
 * Implement the redesign of the User Interface
 * Incorporate the user help documentation 
 * Rebuild the service on the HOT server
-* Maintain key features from the current version
+* Maintain key features from the current version 
 * Add key feature enhancements as listed in GitHub:
+
 1. Allow individual file formats to be selected for export [#78](https://github.com/hotosm/hot-exports/issues/78)
 2. Add the OSMAnd .obf file format [#77](https://github.com/hotosm/hot-exports/issues/77)
 3. Provide projection options, or default to EPSG:4326 [#80](https://github.com/hotosm/hot-exports/issues/80)
@@ -21,7 +22,7 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Architecture
 
-![Architecture](https://drive.google.com/drive/u/0/folders/0Bx3_hrMYdNwLfjl3d0RCd0tsdmNIVER4RWJNMmRyTXlLOXFhS0tuaEVBTzBVS1Q1ellYWk0/0Bx3_hrMYdNwLV1ZzQkw1Sml6RjA/0Bx3_hrMYdNwLfmlIT0ZwekVOR0xPaUxQcUFsQW9ZN2doYnplMy1OS29VSE1fQjg0U3oxOEk)
+![Timeline](file://localhost/Users/mataharimhairi/Downloads/timeline_revised.pdf)
 
 ## Update Reports
 
