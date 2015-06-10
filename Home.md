@@ -21,7 +21,7 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Timeline
 
-![Timeline 1]([[https://github.com/hotosm/osm-export-tool2.wiki.git/master/images/timeline_revised.png]])
+![Timeline 1](wiki/images/timeline_revised.png)
 ![Timeline 2]([[https://github.com/hotosm/osm-export-tool2.wiki.git/master/images/timeline_revised2.png]])
 
 ## Update Reports
