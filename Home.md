@@ -17,12 +17,12 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Architecture
 
-[[images\architecture.png]]
+![Diagram]([[images\architecture.png]])
 
-## Timeplan
+## Timeline
 
-[[images\timeline_revised.png]]
-[[images\timeline_revised2.png]]
+![Timeline 1]([[images\timeline_revised.png]])
+![Timeline 2]([[images\timeline_revised2.png]])
 
 ## Update Reports
 
