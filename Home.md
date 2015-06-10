@@ -2,6 +2,7 @@
 
 There have been many requests from the community for improved downloading of OpenStreetMap (OSM) data through the Humanitarian OpenStreetMap Team (HOT) Export Tool. A generous grant from the Hewlett Foundation has now provided funding making it possible to develop and re-write the tool in Python following the Django framework in order to address key issues identified and listed in the [hot-exports](https://github.com/hotosm/hot-exports/issues?q=is%3Aopen+is%3Aissue+label%3Amust) repository. 
 
+
 ## Deliverables
 
 * Implement the redesign of the User Interface
@@ -15,14 +16,17 @@ There have been many requests from the community for improved downloading of Ope
 3. Provide projection options, or default to EPSG:4326 [#80](https://github.com/hotosm/hot-exports/issues/80)
 4. Include status bar displaying export progress [#74](https://github.com/hotosm/hot-exports/issues/74)
 
+
 ## Architecture
 
 ![Diagram](wiki/images/architecture.png)
+
 
 ## Timeline
 
 ![Timeline 1](wiki/images/timeline_revised.png)
 ![Timeline 2](wiki/images/timeline_revised2.png)
+
 
 ## Update Reports
 
