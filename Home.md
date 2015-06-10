@@ -5,7 +5,7 @@ There have been many requests from the community for improved downloading of Ope
 ## Deliverables
 
 * Implement the redesign of the User Interface
-* Incorporate the user help documentation 
+* Improve user help documentation 
 * Rebuild the service on the HOT server
 * Maintain key features from the current version
 * Add key feature enhancements as listed in GitHub:
@@ -15,14 +15,14 @@ There have been many requests from the community for improved downloading of Ope
 3. Provide projection options, or default to EPSG:4326 [#80](https://github.com/hotosm/hot-exports/issues/80)
 4. Include status bar displaying export progress [#74](https://github.com/hotosm/hot-exports/issues/74)
 
+## Architecture
+
+[[images\architecture.png]]
 
 ## Timeplan
 
-Coming Soon
-
-## Architecture
-
-Coming Soon
+[[images\timeline_revised.png]]
+[[images\timeline_revised2.png]]
 
 ## Update Reports
 
