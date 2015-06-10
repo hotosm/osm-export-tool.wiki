@@ -17,7 +17,7 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Timeplan
 
-![Timeplan](https://drive.google.com/drive/u/0/folders/0Bx3_hrMYdNwLfjl3d0RCd0tsdmNIVER4RWJNMmRyTXlLOXFhS0tuaEVBTzBVS1Q1ellYWk0/0Bx3_hrMYdNwLV1ZzQkw1Sml6RjA/0Bx3_hrMYdNwLfmlIT0ZwekVOR0xPaUxQcUFsQW9ZN2doYnplMy1OS29VSE1fQjg0U3oxOEk)
+![Timeplan](https://drive.google.com/file/d/0Bx3_hrMYdNwLNlFXWVIyVEhTRzdhY2dpcVl0MURkckhHTkRv/view?usp=sharing)
 
 ## Architecture
 
