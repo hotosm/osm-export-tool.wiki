@@ -16,6 +16,9 @@ There have been many requests from the community for improved downloading of Ope
 3. Provide projection options, or default to EPSG:4326 [#80](https://github.com/hotosm/hot-exports/issues/80)
 4. Include status bar displaying export progress [#74](https://github.com/hotosm/hot-exports/issues/74)
 
+## Update Reports
+
+[8th June 2015](https://docs.google.com/document/d/1i-hKIKconoQCfDLCbYpKW_n8a5TdPFqE4FM3UOhOZZ8/edit?usp=sharing)
 
 ## Architecture
 
@@ -27,7 +30,3 @@ There have been many requests from the community for improved downloading of Ope
 ![Timeline 1](wiki/images/timeline_revised.png)
 ![Timeline 2](wiki/images/timeline_revised2.png)
 
-
-## Update Reports
-
-[8th June 2015](https://docs.google.com/document/d/1i-hKIKconoQCfDLCbYpKW_n8a5TdPFqE4FM3UOhOZZ8/edit?usp=sharing)
