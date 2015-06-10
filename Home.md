@@ -7,7 +7,7 @@ There have been many requests from the community for improved downloading of Ope
 * Implement the redesign of the User Interface
 * Incorporate the user help documentation 
 * Rebuild the service on the HOT server
-* Maintain key features from the current version 
+* Maintain key features from the current version
 * Add key feature enhancements as listed in GitHub:
 
 1. Allow individual file formats to be selected for export [#78](https://github.com/hotosm/hot-exports/issues/78)
