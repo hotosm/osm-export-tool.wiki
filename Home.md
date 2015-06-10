@@ -18,11 +18,11 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Timeplan
 
-![Timeplan](https://drive.google.com/file/d/0Bx3_hrMYdNwLNlFXWVIyVEhTRzdhY2dpcVl0MURkckhHTkRv/view?usp=sharing)
+Coming Soon
 
 ## Architecture
 
-![Timeline](file://localhost/Users/mataharimhairi/Downloads/timeline_revised.pdf)
+Coming Soon
 
 ## Update Reports
 
