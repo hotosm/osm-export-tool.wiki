@@ -13,23 +13,16 @@ There have been many requests from the community for improved downloading of Ope
 ### GitHub Issues
 
 #### Must Address
-* Redesign the User Interface (UI) [#68](https://github.com/hotosm/hot-exports/issues/68) [#14](https://github.com/hotosm/hot-exports/issues/14)   
+* Redesign the User Interface (UI) [#88](https://github.com/hotosm/hot-exports/issues/88) [#68](https://github.com/hotosm/hot-exports/issues/68) [#58](https://github.com/hotosm/hot-exports/issues/58) [#14](https://github.com/hotosm/hot-exports/issues/14)   
 * Allow individual file formats to be selected [#78](https://github.com/hotosm/hot-exports/issues/78)
 * Add OSMAnd .obf file format [#77](https://github.com/hotosm/hot-exports/issues/77)
 * Garmin file format export is empty [#65](https://github.com/hotosm/hot-exports/issues/65)
 * Provide projection options, or default to EPSG: 4326 [#80](https://github.com/hotosm/hot-exports/issues/80) [#76](https://github.com/hotosm/hot-exports/issues/76)
 * Include status bar displaying uploading progress [#74](https://github.com/hotosm/hot-exports/issues/74) [#83](https://github.com/hotosm/hot-exports/issues/83) [#75](https://github.com/hotosm/hot-exports/issues/75)
 
-
 #### Likely to Address
 * Exports search using geospatial function with a bounding box [#36](https://github.com/hotosm/hot-exports/issues/36).
 * Put interface translation into Transifex workflow [#67](https://github.com/hotosm/hot-exports/issues/67)
-
-#### Automatically Address
-* Links to pages that do not exist [#88](https://github.com/hotosm/hot-exports/issues/88)
-* Whether or not default tags checkbox is selected, all columns are provided [#82](https://github.com/hotosm/hot-exports/issues/82)
-* Better organisation of presets
-[#58](https://github.com/hotosm/hot-exports/issues/58)
 
 
 ## Update Reports
