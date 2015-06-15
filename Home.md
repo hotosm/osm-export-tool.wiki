@@ -27,7 +27,9 @@ There have been many requests from the community for improved downloading of Ope
 
 ## Update Reports
 
-[8th June 2015](https://docs.google.com/document/d/1i-hKIKconoQCfDLCbYpKW_n8a5TdPFqE4FM3UOhOZZ8/edit?usp=sharing)
+[Week 1 + 2 (30th May 2015)](https://docs.google.com/document/d/1To4bDT2KRLfuJt1X852AxeIPbI6TGP-GJcpF_Qe32DU/edit?usp=sharing)
+[Week 3 (5th June 2015)](https://docs.google.com/document/d/1K2GnP8VHySTPwGnRCUVvJgExOlUqMLvgz6sDFC5edDg/edit?usp=sharing)
+[Week 4 (12th June 2015)](https://docs.google.com/document/d/1H7josr-IsmSlbSyKw4OLoo9isPnvHiW77Xwb4c0M7xw/edit?usp=sharing)
 
 ## Architecture
 
