@@ -35,6 +35,8 @@ There have been many requests from the community for improved downloading of Ope
 
 [Week 5 (19th June 2015)](https://drive.google.com/file/d/0B8TGlEp1xD9TREg0WG4wZ00wLVU/view?usp=sharing)
 
+[Week 6 (26th June 2015)](https://drive.google.com/file/d/0B8TGlEp1xD9Ta1RoZFZIbTRaU0U/view?usp=sharing)
+
 ## Architecture
 
 ![Diagram](wiki/images/architecture.png)
