@@ -39,7 +39,7 @@ There have been many requests from the community for improved downloading of Ope
 
 Week 7 (Holiday)
 
-[Week 8 + 9 (17th July)](https://docs.google.com/document/d/1-GvoblA6I5_JRi4rbIuizrSAdqfT-fkk8l8f0NqQDGo/edit?usp=sharing)
+[Week 8 + 9 (17th July 2015)](https://docs.google.com/document/d/1-GvoblA6I5_JRi4rbIuizrSAdqfT-fkk8l8f0NqQDGo/edit?usp=sharing)
 
 ## Architecture
 
