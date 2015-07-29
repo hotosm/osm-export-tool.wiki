@@ -21,18 +21,27 @@ _Note: This was good to hear, as it is the main purpose of the tool. However we 
 _Very Difficult | Moderately Difficult | Average | Moderately Easy | Very Easy | Did Not Use_
 
 **Overall Experience:**
+
 Most users found this average. 
 
 **Create Export:**
+
 Most users found it moderately easy to select an area and preset file when creating an export.
+
 Most users found it moderately difficult or did not use the SQL Transform, Translation, Upload Configuration File and Visual Tag Chooser feature at all.
 
 **Re-Run Export:**
+
 Most users found it moderately easy to find and re-run an existing export. 
-Feature Applicability 
+
+**Feature Applicability:**
+
 Most users found no need to use the Tag Transform feature.
+
 Most users found no need to use the Language Translation feature.
+
 Most users found no need to use the Upload Configuration File feature.
+
 The re-run feature has been used by most users at least a couple of times.
 
 _Note: It is apparent and verifies assumptions we had regarding the usability of the tool. Most users found it easy enough to select an area and preset file when creating an export, but do not really use the SQL Transform, Translation, Upload Configuration or Visual Tag Chooser. In part this is due to not requiring them, but in some cases it is because the user did not know how to use them as they are confusing with a lack of help documentation_
@@ -40,7 +49,9 @@ _Note: It is apparent and verifies assumptions we had regarding the usability of
 ### Feature Enhancement
 
 **Tag Selection:**
+
 Most users agreed with the use of a tree structure to select specific feature tags for export most effective.
+
 Most users felt that the Visual Tag Chooser should be retired if all of its functions are embedded into the tree structure method for select feature tags.
 
 Most users agreed that having the following options would be effective:
@@ -50,9 +61,13 @@ Most users agreed that having the following options would be effective:
 * a naming convention that will allow filtering of the presets:
 
 1.) Area [ENTER TEXT]
+
 2.) Date [GENERATED AUTOMATICALLY]
+
 3.) Features [GENERATED AUTOMATICALLY]
+
 4.) Event [ENTER TEXT]
+
 5.) Description [ENTER TEXT] *Optional
 
 _Note: As the Visual Tag Chooser was also listed as a function that was not really utilised, with one comment stating that they had been using the export tool for quite some time before they even realised it existed. One of the aims in the UI redesign is to provide the functionality of the Visual Tag Chooser built in as a step when creating a new export. Feature tags can be selected from the tree structure, but there will also be the option to load a preset or use an existing saved one._ 
