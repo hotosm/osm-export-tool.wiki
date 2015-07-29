@@ -34,7 +34,7 @@ _Very Difficult | Moderately Difficult | Average | Moderately Easy | Very Easy |
 
 * Most users found it moderately easy to find and re-run an existing export. 
 
-**Feature Applicability:**
+### Feature Applicability:
 
 * Most users found no need to use the Tag Transform feature.
 * Most users found no need to use the Language Translation feature.
@@ -50,10 +50,11 @@ _Note: It is apparent and verifies assumptions we had regarding the usability of
 * Most users agreed with the use of a tree structure to select specific feature tags for export most effective.
 * Most users felt that the Visual Tag Chooser should be retired if all of its functions are embedded into the tree structure method for select feature tags.
 * Most users agreed that having the following options would be effective:
+
 1. Save the selection as a preset file and add it to the global store (can be accessed by everyone).
 2. Save the selection as a preset file and add it to their personal store (only accessed by themselves).
 3. If the user selects no to both options, than the tag selections will not be saved and are only used during that export session.
-4 A naming convention that will allow filtering of the presets:
+4. A naming convention that will allow filtering of the presets:
 
 Area [ENTER TEXT]
 
