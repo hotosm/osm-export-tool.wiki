@@ -8,21 +8,21 @@ A previous redesign of the UI was done at State of the Map last year, which can 
 
 ## Overview
 
-From the [UI mock-up](https://moqups.com/Arvst/4GrXLm9E) you will see that the website is split into three sections:
+The [UI mock-up](https://moqups.com/Arvst/4GrXLm9E)is split into three main sections:
 
-* Creating a New Export
-* Stored Existing Exports
-* Stored Configuration Files
+1. Creating a New Export
+2. Stored Existing Exports
+3. Stored Configuration Files
 
 **Note:** This is still a rough design with some of the details not yet included, such as complete help documentation and pop-up information boxes.
 
 
 ### Creating a New Export
 
-To create a new export the user must login/register. 
+* To create a new export the user must login/register. 
 Once logged in the user will be directed to the homepage to create an export.
 
-The new layout works as a sort of wizard, taking the user through a number of tabs they must complete in order to be able to create an export:
+* The new layout works as a sort of wizard, taking the user through a number of tabs they must complete in order to be able to create an export:
 
 **Describe Export:** Enter the name, description and event of the export you wish to create, and select the area on the map (right section) and click 'Next'.
 
