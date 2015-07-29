@@ -1,4 +1,4 @@
-## Introduction
+## Overview
 
 The redesign of the HOT Export Tool UI is aimed at making it much easier for users to navigate the available functions, through a fluid and instinctive process, with the guidance of better help documentation. 
 
@@ -6,7 +6,7 @@ The style, colour scheme and layout takes its inspiration from that of the [HOT 
 
 A previous redesign of the UI was done at State of the Map last year, which can be found on the Export Tool Version 1 GitHub repository as [issue #68](https://github.com/hotosm/hot-exports/issues/68). This was also taken into account and factored into the design. 
 
-## Overview
+## Breakdown
 
 The [UI mock-up](https://moqups.com/Arvst/4GrXLm9E)is split into three main sections:
 
