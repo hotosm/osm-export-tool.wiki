@@ -50,20 +50,15 @@ _Note: It is apparent and verifies assumptions we had regarding the usability of
 * Most users agreed with the use of a tree structure to select specific feature tags for export most effective.
 * Most users felt that the Visual Tag Chooser should be retired if all of its functions are embedded into the tree structure method for select feature tags.
 * Most users agreed that having the following options would be effective:
-
 1. Save the selection as a preset file and add it to the global store (can be accessed by everyone).
 2. Save the selection as a preset file and add it to their personal store (only accessed by themselves).
 3. If the user selects no to both options, than the tag selections will not be saved and are only used during that export session.
 4. A naming convention that will allow filtering of the presets:
 
 Area [ENTER TEXT]
-
 Date [GENERATED AUTOMATICALLY]
-
 Features [GENERATED AUTOMATICALLY]
-
 Event [ENTER TEXT]
-
 Description [ENTER TEXT] *Optional
 
 _Note: As the Visual Tag Chooser was also listed as a function that was not really utilised, with one comment stating that they had been using the export tool for quite some time before they even realised it existed. One of the aims in the UI redesign is to provide the functionality of the Visual Tag Chooser built in as a step when creating a new export. Feature tags can be selected from the tree structure, but there will also be the option to load a preset or use an existing saved one._ 
