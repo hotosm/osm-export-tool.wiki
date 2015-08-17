@@ -45,6 +45,10 @@ Week 7 (Holiday)
 
 [Week 11 (31st July 2015)](https://docs.google.com/document/d/1gSHIw7rQa8lrj_yT6Dt_T5cRuWHKFBsqt9SP_56E0HA/edit?usp=sharing)
 
+Week 12 (Holiday)
+
+[Week 13 (16th August 2015)](https://docs.google.com/document/d/1J14uAlvAqVZ1iCFFvBpO56Pz6Ldwwtom2eVGW2irIwE/edit?usp=sharing)
+
 ## Architecture
 
 ![Diagram](wiki/images/architecture.png)
