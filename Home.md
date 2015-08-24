@@ -49,6 +49,8 @@ Week 12 (Holiday)
 
 [Week 13 (16th August 2015)](https://docs.google.com/document/d/1J14uAlvAqVZ1iCFFvBpO56Pz6Ldwwtom2eVGW2irIwE/edit?usp=sharing)
 
+[Week 14 (23rd August 2015)](https://docs.google.com/document/d/1R0lF6oj5igHU6Nfao51fbCjC0yzfM95jMdfDylmIEBE/edit?usp=sharing)
+
 ## Architecture
 
 ![Diagram](wiki/images/architecture.png)
