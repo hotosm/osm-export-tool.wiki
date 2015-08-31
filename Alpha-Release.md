@@ -11,22 +11,26 @@ A special thanks goes out to Brian O’Hare who has worked relentlessly on the r
 There are some key changes that have been made between the original Export Tool and the redevelopment in the aim to make the tool easier to use, more efficient and provide the user with the main functionality to export their required OSM data in a number of requested file formats. The changes were made based on the results of a user survey and are listed below:
 
 **User Login**
+
 Added:
 * Login with OSM Username
 
 **Create Export**
+
 Added:
 * Interactive Map
 - Zoom to selected area
 - Search by name or coordinates
 
 **File Formats**
+
 Added:
 * Esri .SHP (Thematic Layers)
 * Garmin .MAP
 * OsmAnd .OBF
 
 **Feature Selection**
+
 Added:
 * Tree Tag Structure
 - Option of HDM and OSM data model
@@ -34,14 +38,17 @@ Added:
 - Save selection as preset file
 
 Removed:
+
 * Visual Tag Chooser
 
 **Configuration Files**
+
 Removed:
 * Schema Transform 
 * Language Translation
 
 **Exports Store**  
+
 Added:
 * Filtering Options
 - Keyword
@@ -49,6 +56,7 @@ Added:
 - Interactive Map
 
 **Presets Store**  
+
 Added:
 * Filtering Options
 - Keyword
