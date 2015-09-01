@@ -2,7 +2,7 @@
 
 The new HOT OSM Export Tool is being released for its Alpha phase on the 31st August. Please help us iron out any bugs or oversights by testing out the [new site](http://hot.geoweb.io/jobs/create/) and logging any issues on the dedicated GitHub repository. 
 
-The Alpha phase runs from the 31st August till the 18th September, when the Beta release is scheduled for the final testing phase before the new site is migrated and goes live on the 28th September. 
+The Alpha phase runs from the 31st August till the 18th September, when the Beta release is scheduled for the final testing phase before the new site is migrated and goes live on the 28th September. Please note that we're testing with African data only due to disk constraints on the development server.
 
 A special thanks goes out to Brian O’Hare who has worked relentlessly on the redevelopment, Arushi Vashist for supporting the work, the community for their feedback and the Hewlett Foundation, who’s generous grant made it possible to create a better tool to meet all your OSM data exporting needs. 
 
@@ -13,7 +13,7 @@ There are some key changes that have been made between the original Export Tool 
 **User Login**
 
 Added:
-* Login with OSM Username
+* Login with OSM Username ~ TODO
 
 **Create Export**
 
