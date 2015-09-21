@@ -53,6 +53,12 @@ Week 12 (Holiday)
 
 [Week 15 (30th August 2015)] (https://docs.google.com/document/d/142v0ty3CsNlMZqG_XSBcT9LAvV415IfOcaiigcm2t5k/edit?usp=sharing)
 
+[Week 16 (6th September 2015)](https://docs.google.com/document/d/1v_4nqcgK7kfxpnGyCOXY0l_KyAlVL4PNjamf02z4yAM/edit?usp=sharing) 
+
+[Week 17 (16th September 2015)](https://docs.google.com/document/d/1dsxYGlGUKSOAFwGWQAwgY59YUGrTF87PcSInkCi7jVw/edit?usp=sharing) 
+
+[Week 18 (20th September 2015)](https://docs.google.com/document/d/1pa_e323LVH-CzmUerYpvff3YzvVs-g9JdNwDxV7XWUw/edit?usp=sharing) 
+
 ## Architecture
 
 ![Diagram](wiki/images/architecture.png)
