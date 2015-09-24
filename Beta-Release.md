@@ -10,22 +10,34 @@ Thank you to the community for their feedback and the Hewlett Foundation, who’
 
 There are some key changes that have been made between the original Export Tool and the redevelopment in the aim to make the tool easier to use, more efficient and provide the user with the main functionality to export their required OSM data in a number of requested file formats. The changes were made based on the results of a user survey and are listed below:
 
-**User Login**
+**Login**
 
 Added:
 * Login with OSM username
+* Register email when first sign up (a download link is sent when export is complete)
 
 **Create Export**
 
 Added:
-* Interactive Map
-- Zoom to selected area
-- Search by name or coordinates
+* Select area
+- Search area by place name or coordinates
+- Zoom to selection
+- Reset map
+- Map scale bar
+* Export details
+- Coordinates of selected area (double check the right location and can line up a following export easier)
+- Size of area exported
+- List of feature tags selected (to check before re-running)
+* Export Options
+- Publish loaded preset publicly
+- Save feature selection privately
+- Publish feature selection publicly
+- Publish export publicly
 
 **File Formats**
 
 Added:
-* Esri .SHP (Thematic Layers)
+* Esri .SHP (Thematic Layers - splits data into individual point, polyline and polygon feature tables)
 * Garmin .MAP
 * OsmAnd .OBF
 
@@ -34,7 +46,7 @@ Added:
 Added:
 * Tree Tag Structure
 - Option of HDM and OSM data model
-- Expand branches and select individual features
+- Expand branches and select individual feature tags
 - Save selection as XML preset file
 
 Removed:
@@ -55,7 +67,6 @@ Added:
 - Start and End Date
 - Private versus Public
 - Interactive Map
-
 
 **Presets**  
 
