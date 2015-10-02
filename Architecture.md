@@ -1,0 +1,1 @@
+![Architecture Diagram](https://github.com/hotosm/osm-export-tool2/blob/master/doc/architecture.png)
