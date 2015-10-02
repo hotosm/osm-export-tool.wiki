@@ -10,4 +10,8 @@ Once the new export task has been defined and the new utility added, the **EXPOR
 
 The UI must then be updated to reflect the fact that a new export format is available. This can be done by adding a new [ExportFormat](https://github.com/hotosm/osm-export-tool2/blob/master/jobs/models.py#L82) object in the admin interface. The 'slug' in the ExportFormat should map to the 'slug' in the settings. Ideally the [insert_export_formats](https://github.com/hotosm/osm-export-tool2/blob/master/jobs/migrations/insert_export_formats.py#L12) migration should be updated to add the new format.
 
-Finally, the UI needs to be updated to report the status of pending, running and completed export tasks. Three methods in the [detail.js](https://github.com/hotosm/osm-export-tool2/blob/master/ui/static/ui/js/detail.js)
+Finally, the UI needs to be updated to report the status of pending, running and completed export tasks. Three methods in the [detail.js](https://github.com/hotosm/osm-export-tool2/blob/master/ui/static/ui/js/detail.js) file need to be updated to report the status of the export task.
+
+1. [loadCompletedRunDetails](https://github.com/hotosm/osm-export-tool2/blob/master/ui/static/ui/js/detail.js#L189)
+2. [initSubmittedRunPanel](https://github.com/hotosm/osm-export-tool2/blob/master/ui/static/ui/js/detail.js#L363)
+3. [updateSubmittedRunDetails](https://github.com/hotosm/osm-export-tool2/blob/master/ui/static/ui/js/detail.js#L564)
