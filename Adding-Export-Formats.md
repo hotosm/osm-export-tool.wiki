@@ -8,6 +8,6 @@ A utility should be added to the **utils** package which does the work of creati
 
 Once the new export task has been defined and the new utility added, the **EXPORT_TASKS** setting in the [project settings](https://github.com/hotosm/osm-export-tool2/blob/master/hot_exports/settings/project.py) file should be updated to add the fully qualified path  to the new export task. The setting is a dictionary mapping a 'slug' for the export task to the export task class. 
 
-The UI must then be updated to reflect the fact that a new export format is available. This can be done by adding a new [ExportFormat](https://github.com/hotosm/osm-export-tool2/blob/master/jobs/models.py#L82) object in the admin interface. Ideally the [insert_export_formats](https://github.com/hotosm/osm-export-tool2/blob/master/jobs/migrations/insert_export_formats.py#L12) migration should be updated to add the new format.
+The UI must then be updated to reflect the fact that a new export format is available. This can be done by adding a new [ExportFormat](https://github.com/hotosm/osm-export-tool2/blob/master/jobs/models.py#L82) object in the admin interface. The 'slug' in the ExportFormat should map to the 'slug' in the settings. Ideally the [insert_export_formats](https://github.com/hotosm/osm-export-tool2/blob/master/jobs/migrations/insert_export_formats.py#L12) migration should be updated to add the new format.
 
-Finally, the UI needs to be updated to report the status of pending, running and completed export tasks. 
+Finally, the UI needs to be updated to report the status of pending, running and completed export tasks. Three methods in the [detail.js](https://github.com/hotosm/osm-export-tool2/blob/master/ui/static/ui/js/detail.js)
