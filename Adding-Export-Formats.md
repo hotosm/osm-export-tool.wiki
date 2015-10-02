@@ -6,4 +6,4 @@ New export tasks should extend the abstract class [ExportTask](https://github.co
 
 A utility should be added to the **utils** package which does the work of creating the new export files. See example utilities in the **utils** package. 
 
-Once the new export task has been defined and the new utility added, the EXPORT_TASKS setting in the [project settings](https://github.com/hotosm/osm-export-tool2/blob/master/hot_exports/settings/project.py) file should be updated to add the fully qualified path  to the new export task. The setting is a dictionary mapping a 'slug' for the export task to the export task class. 
+Once the new export task has been defined and the new utility added, the **EXPORT_TASKS** setting in the [project settings](https://github.com/hotosm/osm-export-tool2/blob/master/hot_exports/settings/project.py) file should be updated to add the fully qualified path  to the new export task. The setting is a dictionary mapping a 'slug' for the export task to the export task class. 
