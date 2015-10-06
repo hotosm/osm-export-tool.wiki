@@ -10,19 +10,28 @@ Most importantly the redevelopment of the HOT Export Tool would not of been poss
 
 There are some key changes that have been made between the original Export Tool and the redevelopment in the aim to make the tool easier to use, more efficient and provide the user with the main functionality to export their required OSM data in a number of requested file formats. The changes were made based on the results of a user survey and are listed below:
 
+**Data Updates**
+
+Upgrade:
+* New tool updates the OSM data every minute
+* Old tool updated the OSM data on average between 10-15 minutes
+
 **Login**
 
 Added:
 * Login with OSM username
-* Register email when first sign up (a download link is sent when export is complete)
+* Register email address when first sign up (a download link is sent when export is complete)
 
 **Create Export**
 
 Added:
 * Select area
 _- Search area by place name or coordinates_
+
 _- Zoom to selection_
+
 _- Reset map_
+
 _- Map scale bar_
 
 * Export details
