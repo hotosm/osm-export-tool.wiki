@@ -25,7 +25,7 @@ Added:
 **Create Export**
 
 Added:
-* Select area
+_Select area_
 - Search area by place name or coordinates
 - Zoom to selection
 - Reset map
