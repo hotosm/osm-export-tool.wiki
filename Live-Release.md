@@ -4,7 +4,7 @@ The newly redeveloped HOT Export Tool was released LIVE on the 6th October 2015.
 
 ### Special Thanks
 
-The redevelopment of the HOT Export Tool would not of been possible without the generous grant of the Hewlett Foundation. So we would just like to acknowledge their support here, which made it possible to hire [Brian O'Hare](https://github.com/bjohare) the developer and [Mhairi O'Hara](https://github.com/mataharimhairi) the project manager. Thank you as well to [Arushi Vashist](https://github.com/arushivashist), our Outreachy intern who assisted with numerous aspects of the redevelopment and [Dražen Odobašić](https://github.com/dodobas) our systems administrator who helped launch the live site.  
+The creation of the new HOT Export Tool would not of been possible without the generous grant of the Hewlett Foundation. So we would just like to acknowledge their support, which made it possible to hire [Brian O'Hare](https://github.com/bjohare) the developer and [Mhairi O'Hara](https://github.com/mataharimhairi) the project manager. Thank you as well to [Arushi Vashist](https://github.com/arushivashist), our Outreachy intern who assisted with numerous aspects of the redevelopment and [Dražen Odobašić](https://github.com/dodobas) our systems administrator who helped launch the live site.  
 
 ## Testing and Feedback
 
