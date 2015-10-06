@@ -8,7 +8,7 @@ Most importantly the redevelopment of the HOT Export Tool would not of been poss
 
 ## Version Changes
 
-There are some key changes that have been made between the original Export Tool and the redevelopment in the aim to make the tool easier to use, more efficient and provide the user with the main functionality to export their required OSM data in a number of requested file formats. The changes were made based on the results of a user survey and are listed below:
+The changes made between the old and new HOT Export Tool were aimed at making the tool easier to use, more efficient and provide the user with the main functionality needed to export their OSM data in a number of geodata file formats. The changes were made based on the results of a user survey and are listed below:
 
 **Data Updates**
 
@@ -26,13 +26,10 @@ Added:
 
 Added:
 * Select area
-_- Search area by place name or coordinates_
-
-_- Zoom to selection_
-
-_- Reset map_
-
-_- Map scale bar_
+- Search area by place name or coordinates
+- Zoom to selection
+- Reset map
+- Map scale bar
 
 * Export details
 _- Coordinates of selected area (double check the right location and can line up a following export easier)_
