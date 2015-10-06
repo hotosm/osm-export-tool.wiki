@@ -25,22 +25,23 @@ Added:
 **Create Export**
 
 Added:
-_Select area_
+
+_Select Area_
 - Search area by place name or coordinates
 - Zoom to selection
 - Reset map
 - Map scale bar
 
-* Export details
-_- Coordinates of selected area (double check the right location and can line up a following export easier)_
-_- Size of area exported_
-_- List of feature tags selected (to check before re-running)_
+_Export Details_
+- Coordinates of selected area (double check the right location and can line up a following export easier)
+- Size of area exported
+- List of feature tags selected (to check before re-running)
 
-* Export Options
-_- Publish loaded preset publicly_
-_- Save feature selection privately_
-_- Publish feature selection publicly_
-_- Publish export publicly_
+_Export Options_
+- Publish loaded preset publicly
+- Save feature selection privately
+- Publish feature selection publicly
+- Publish export publicly
 
 **File Formats**
 
@@ -52,10 +53,11 @@ Added:
 **Feature Selection**
 
 Added:
-* Tree Tag Structure
-_- Option of HDM and OSM data model_
-_- Expand branches and select individual feature tags_
-_- Save selection as XML preset file_
+
+_Tree Tag Structure_
+- Option of HDM and OSM data model
+- Expand branches and select individual feature tags
+- Save selection as XML preset file
 
 Removed:
 
@@ -70,19 +72,21 @@ Removed:
 **Exports**  
 
 Added:
-* Filtering Options
-_- Keyword_
-_- Start and End Date_
-_- Private versus Public_
-_- Interactive Map_
+
+_Filtering Options_
+- Keyword
+- Start and End Date
+- Private versus Public
+- Interactive Map
 
 **Presets**  
 
 Added:
-* Filtering Options
-_- Keyword_
-_- Start and End Date_
-_- Private versus Public_
+
+_Filtering Options_
+- Keyword
+- Start and End Date
+- Private versus Public
 
 ### Testing Areas
 
