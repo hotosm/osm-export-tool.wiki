@@ -1,14 +1,22 @@
 ## Overview
 
-The redeveloped HOT Export Tool was released LIVE on the 6th October 2015. Please login to the [site](https://export.hotosm.org/en/) with your OSM username and explore some of the new functionality, such as the use of [Nominatim] (http://wiki.openstreetmap.org/wiki/Nominatim) to search for areas of interest and the [Tree Tag](http://export.hotosm.org/en/help/features#tree) to select specific features for export. 
+The newly redeveloped HOT Export Tool was released LIVE on the 6th October 2015. Please login to the [site](https://export.hotosm.org/en/) with your OSM username and explore some of the new functionality, such as the use of [Nominatim] (http://wiki.openstreetmap.org/wiki/Nominatim) to search for areas of interest and the [Tree Tag](http://export.hotosm.org/en/help/features#tree) to select specific features for export. 
 
-A full list of new functionality and the changes between the old and new tool can be found below. Please continue to test the site and help us iron out any bugs we may have missed. Similarly please add any feature requests or enhancements you feel would greatly improve the HOT Export Tool to the GitHub repository [issues](https://github.com/hotosm/osm-export-tool2/issues). We would just like to say thank you to the whole community for their feedback and support.
+### Special Thanks
 
-Most importantly the redevelopment of the HOT Export Tool would not of been possible without the generous grant from the Hewlett Foundation. So we would just like to acknowledge their support here, which made it possible to hire [Brian O'Hare](https://github.com/bjohare) the developer and [Mhairi O'Hara](https://github.com/mataharimhairi) the project manager. Thank you as well to [Arushi Vashist](https://github.com/arushivashist), our Outreachy intern who assisted with numerous aspects of the redevelopment and [Dražen Odobašić](https://github.com/dodobas) our systems administrator who helped launch the live site.  
+The redevelopment of the HOT Export Tool would not of been possible without the generous grant of the Hewlett Foundation. So we would just like to acknowledge their support here, which made it possible to hire [Brian O'Hare](https://github.com/bjohare) the developer and [Mhairi O'Hara](https://github.com/mataharimhairi) the project manager. Thank you as well to [Arushi Vashist](https://github.com/arushivashist), our Outreachy intern who assisted with numerous aspects of the redevelopment and [Dražen Odobašić](https://github.com/dodobas) our systems administrator who helped launch the live site.  
+
+## Testing and Feedback
+
+The new tool went through a series of testing during the Alpha and Beta phase, but there is always room for improvement. Please continue to test the site and help us iron out any bugs we may have missed. Similarly please add any feature requests or enhancements you feel would greatly improve the HOT Export Tool to the GitHub repository [issues](https://github.com/hotosm/osm-export-tool2/issues). We would just like to say thank you to the whole community for their continued feedback and support.
+
+### Help Documentation
+
+Detailed [help documentation](http://export.hotosm.org/en/help) has been created and added to the site in order to help guide users through the various functionality offered as well as provide some insight into how the processes work. Please refer to this if you find yourself at a loss with some of the new features, although the new site has been developed to be intuitive so that hopefully you won't have to. 
 
 ## Version Changes
 
-The changes made between the old and new HOT Export Tool were aimed at making the tool easier to use, more efficient and provide the user with the main functionality needed to export their OSM data in a number of geodata file formats. The changes were made based on the results of a user survey and are listed below:
+The changes made between the old and new HOT Export Tool were aimed at making the tool easier to use, more efficient and provide the user with the main functionality needed to export their OSM data in a number of geodata file formats. A full list of of the changes can be found below: 
 
 **Data Updates**
 
@@ -87,38 +95,3 @@ _Filtering Options_
 - Keyword
 - Start and End Date
 - Private versus Public
-
-### Testing Areas
-
-Being open source, we would greatly appreciate the communities input into testing the site during its Beta release. Overall testing of the site will be extremely beneficial, but there are some key areas we would like to request your assistance on:
-
-**Browsers Compatibility**
-
-Thorough testing is required to ensure that the new site works well with multiple browsers, devices and platforms.
-
-* Chrome
-* Mozilla
-* Safari
-* Explorer
-* Opera 
-
-**Platform Compatibility**
-* Desktops
-* Tablets
-* Smart Phones
-
-**Internationalisation**
-
-The idea is to have the website translated into as many languages as possible so that the tool can be used around the world. As we are connecting the site to Transifex to enable the crowd-sourcing of translating, it would be highly beneficial for this to be tested during the Alpha phase to ensure that we have this set up correctly.
-
-**Help Documentation**
-
-Please highlight if any of the help documentation does not make sense, or you feel that we could elaborate on some areas to assist the users with navigation and use of the tool. Do note that the documentation is being finalised over the next couple of days as the site functionality is now set for the Live release. Additional screen grabs will be added to appropriate sections in the help documentation to visually guide users. 
-
-**Export Creation**
-
-Finally and most importantly is the testing of creating new exports and ensuring that the data downloaded is correct. Please also check that the new export is saved correctly depending on whether you choose to save it 'Privately' or publish it 'Publicly' for everyone to use. Similarly please check this is also working for the creation of presets when using the Tree Tag Structure on the 'Select Features' tab or when uploading or selecting a preset file on the 'Select Preset' tab.
-
-### Common Questions
-
-This is where answers to questions presented by the community during the Beta phase will be kept to ensure that everyone is up-to-date on the discussion surrounding the release. This also serves to reduce the amount of duplicated questions, as time will be limited during this period for response due to work being carried out to address GitHub issues.
