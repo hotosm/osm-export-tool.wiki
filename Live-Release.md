@@ -6,7 +6,7 @@ The newly redeveloped HOT Export Tool was released LIVE on the 6th October 2015.
 
 The creation of the new HOT Export Tool would not of been possible without the generous grant of the Hewlett Foundation. So we would just like to acknowledge their support, which made it possible to hire [Brian O'Hare](https://github.com/bjohare) the developer and [Mhairi O'Hara](https://github.com/mataharimhairi) the project manager. Thank you as well to [Arushi Vashist](https://github.com/arushivashist), our Outreachy intern who assisted with numerous aspects of the redevelopment and [Dražen Odobašić](https://github.com/dodobas) our systems administrator who helped launch the live site.  
 
-## Testing and Feedback
+### Testing and Feedback
 
 The new tool went through a series of testing during the Alpha and Beta phase, but there is always room for improvement. Please continue to test the site and help us iron out any bugs we may have missed. Similarly please add any feature requests or enhancements you feel would greatly improve the HOT Export Tool to the GitHub repository [issues](https://github.com/hotosm/osm-export-tool2/issues). We would just like to say thank you to the whole community for their continued feedback and support.
 
@@ -14,7 +14,7 @@ The new tool went through a series of testing during the Alpha and Beta phase, b
 
 Detailed [help documentation](http://export.hotosm.org/en/help) has been created and added to the site in order to help guide users through the various functionality offered as well as provide some insight into how the processes work. Please refer to this if you find yourself at a loss with some of the new features, although the new site has been developed to be intuitive so that hopefully you won't have to. 
 
-## Version Changes
+### Version Changes
 
 The changes made between the old and new HOT Export Tool were aimed at making the tool easier to use, more efficient and provide the user with the main functionality needed to export their OSM data in a number of geodata file formats. A full list of of the changes can be found below: 
 
