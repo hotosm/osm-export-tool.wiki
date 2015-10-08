@@ -1,0 +1,1 @@
+To add a HOT Export Region, login to the HOT Exports [admin interface](http://export.hotosm.org/admin). In the Jobs panel click on the 'Regions' link. Click the 'Add Region +' button. Give the new Region a name and short description.
