@@ -1,0 +1,1 @@
+To add a HOT Export Region, login to the HOT Exports [admin interface](http://export.hotosm.org/admin)
