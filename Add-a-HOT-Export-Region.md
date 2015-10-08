@@ -2,4 +2,4 @@ To add a HOT Export Region, login to the HOT Exports [admin interface](http://ex
 
 On the map, the 'Add Polygon' tool is preselected. To add the region extent, click on the map to draw the new region extent. Double click to finish drawing. The region extent can be modified by clicking on the 'modify polygon' tool. Click on the region polygon. The vertices of the polygon will become visible and can be dragged to new positions to modify the shape of the polygon. As the polygon is modified, new vertices are added. Once you're happy with the new region polygon, click 'Save'.
 
-To verify that the Region has been added, go to the HOT Export Tool [create export](http://export.hotosm.org/exports/create) page.
+To verify that the Region has been added, go to the HOT Export Tool [create export](http://export.hotosm.org/exports/create) page. You should be able to see the new region on the map.
