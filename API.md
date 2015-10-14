@@ -58,4 +58,4 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 </code>
     
 To monitor the resulting export run retreive the `uid` value from the returned json
-and call http://export.hotosm.org/api/runs?job_uid=the_returned_uid
+and call the Run api `/api/runs?job_uid=the_returned_uid`
