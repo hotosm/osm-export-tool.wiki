@@ -143,7 +143,7 @@ The returned JSON has the following format:
 
 **Get** `/api/export_uid`
 
-Return the export with the specified `uid`.
+Return the export with the specified `uid`. Returns a more detailed representation than the list api.
 
 ```json
 {
