@@ -29,7 +29,6 @@ Request data can be posted as either `application/x-www-form-urlencoded` or `app
 This example will create a publicly published export using the default set of HDM tags
 for an area around Dar es Salaam, Tanzania. The export will create thematic shapefile, shapefile and kml files.
     
-<pre>
     {
         "name": "Dar es Salaam",
         "description": "A description of the test export",
@@ -41,7 +40,6 @@ for an area around Dar es Salaam, Tanzania. The export will create thematic shap
         "formats": ["thematic", "shp", "kml"],
         "published": "true"
     }
-</pre>
     
 To create an export with a default set of tags, save the example json request
 to a local file called **request.json** and run the following command from the
