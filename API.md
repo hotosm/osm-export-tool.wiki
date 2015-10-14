@@ -148,30 +148,30 @@ Return the export with the specified `uid`.
 ```json
 {
     "uid": "aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
-    "url": "http://hot.geoweb.io/api/jobs/aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
+    "url": "http://export.hotosm.org/api/jobs/aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
     "name": "Dar es Salaam",
     "description": "A description of the test export",
     "event": "A HOT project or activation",
     "created_at": "2015-10-14T12:49:18.264186Z",
-    "owner": "bjohare",
+    "owner": "the_owner",
     "exports": [
         {
             "uid": "317acc7d-daa8-4699-beba-b274cb59c99d",
-            "url": "http://hot.geoweb.io/api/formats/obf",
+            "url": "http://export.hotosm.org/api/formats/obf",
             "slug": "obf",
             "name": "OBF Format",
             "description": "OSMAnd OBF"
         },
         {
             "uid": "c81bab45-e0fc-4cc4-ba1e-58964b4e9fcf",
-            "url": "http://hot.geoweb.io/api/formats/shp",
+            "url": "http://export.hotosm.org/api/formats/shp",
             "slug": "shp",
             "name": "ESRI Shapefile Format",
             "description": "Esri SHP (OSM Schema)"
         },
         {
             "uid": "db68fa20-8336-4a8c-8557-a6ac7abec52e",
-            "url": "http://hot.geoweb.io/api/formats/kml",
+            "url": "http://export.hotosm.org/api/formats/kml",
             "slug": "kml",
             "name": "KML Format",
             "description": "Google Earth KMZ"
@@ -186,7 +186,7 @@ Return the export with the specified `uid`.
         "uid": "c5d55b6e-73c0-4c0d-87af-c4c74afb6a15",
         "name": "Africa",
         "description": "African region",
-        "url": "http://hot.geoweb.io/api/regions/c5d55b6e-73c0-4c0d-87af-c4c74afb6a15"
+        "url": "http://export.hotosm.org/api/regions/c5d55b6e-73c0-4c0d-87af-c4c74afb6a15"
     },
     "extent": {
         "type": "Feature",
