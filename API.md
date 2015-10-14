@@ -68,8 +68,8 @@ Returns the following JSON array.
 
 **Request parameters**
 
-* page_size: The number of results to return per page (default 10).
-* page: The page of results to return.
+* **page_size**: The number of results to return per page (default 10).
+* **page**: The page of results to return.
 
 The response will contain `Link` and `Content-Range` headers which can be used for pagination, for example:
 
