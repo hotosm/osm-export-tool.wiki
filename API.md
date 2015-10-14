@@ -7,6 +7,10 @@ for creating, listing and deleting export jobs.
     
 Updates to existing exports are not supported as exports can be cloned.
 
+###List exports
+
+**GET** `/api/jobs`
+
 ###Create an export
 
 **POST** `/api/jobs`
