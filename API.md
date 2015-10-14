@@ -11,6 +11,60 @@ Updates to existing exports are not supported as exports can be cloned.
 
 **GET** `/api/jobs`
 
+```json
+[
+    {
+        "uid": "23a794ce-316e-48f1-891a-da44436dfb00",
+        "url": "http://hot.geoweb.io/api/jobs/23a794ce-316e-48f1-891a-da44436dfb00",
+        "name": "Dar es Salaam",
+        "description": "A description of the test export",
+        "event": "",
+        "created_at": "2015-10-14T13:38:26.473511Z",
+        "owner": "bjohare",
+        "extent": {
+            "type": "Feature",
+            "properties": {
+                "uid": "23a794ce-316e-48f1-891a-da44436dfb00",
+                "name": "Dar es Salaam"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            39.054879,
+                            -7.036697
+                        ],
+                        [
+                            39.054879,
+                            -6.610281
+                        ],
+                        [
+                            39.484149,
+                            -6.610281
+                        ],
+                        [
+                            39.484149,
+                            -7.036697
+                        ],
+                        [
+                            39.054879,
+                            -7.036697
+                        ]
+                    ]
+                ]
+            }
+        },
+        "region": {
+            "uid": "c5d55b6e-73c0-4c0d-87af-c4c74afb6a15",
+            "name": "Africa",
+            "description": "African region",
+            "url": "http://hot.geoweb.io/api/regions/c5d55b6e-73c0-4c0d-87af-c4c74afb6a15"
+        },
+        "published": false
+    },
+```
+
 ###Create an export
 
 **POST** `/api/jobs`
