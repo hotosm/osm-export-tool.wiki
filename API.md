@@ -176,20 +176,7 @@ Return the export with the specified `uid`.
             "name": "KML Format",
             "description": "Google Earth KMZ"
         },
-        {
-            "uid": "969041af-b32a-4c6b-be2f-27af5af11cce",
-            "url": "http://hot.geoweb.io/api/formats/garmin",
-            "slug": "garmin",
-            "name": "Garmin Map Format",
-            "description": "Garmin Map"
-        },
-        {
-            "uid": "77e36177-58b2-410d-8886-4e53934950f0",
-            "url": "http://hot.geoweb.io/api/formats/thematic",
-            "slug": "thematic",
-            "name": "ESRI Shapefile Format (Thematic)",
-            "description": "Esri SHP (Thematic Schema)"
-        }
+        ...
     ],
     "configurations": [],
     "published": false,
@@ -274,39 +261,6 @@ Return the export with the specified `uid`.
             "data_model": "HDM",
             "geom_types": [
                 "polygon"
-            ]
-        },
-        {
-            "key": "building",
-            "value": "church",
-            "data_model": "HDM",
-            "geom_types": [
-                "polygon"
-            ]
-        },
-        {
-            "key": "building",
-            "value": "mosque",
-            "data_model": "HDM",
-            "geom_types": [
-                "polygon"
-            ]
-        },
-        {
-            "key": "building",
-            "value": "synagogue",
-            "data_model": "HDM",
-            "geom_types": [
-                "polygon"
-            ]
-        },
-        {
-            "key": "addr:housenumber",
-            "value": "",
-            "data_model": "HDM",
-            "geom_types": [
-                "polygon",
-                "point"
             ]
         },
         ...
