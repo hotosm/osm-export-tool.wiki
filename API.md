@@ -15,19 +15,19 @@ Request data can be posted as either `application/x-www-form-urlencoded` or `app
 
 **Request parameters**:
     
-* name (required): The name of the export.
-* description (required): A description of the export.
-* event: The project or event associated with this export, eg Nepal Activation.
-* xmin (required): The minimum longitude coordinate.
-* ymin (required): The minimum latitude coordinate.
-* xmax (required): The maximum longitude coordinate.
-* ymax (required): The maximum latitude coordinate.
-* formats (required): One of the supported export formats ([html](http://export.hotosm.org/api/formats) or [json](http://export.hotosm.org/api/formats.json)).
+* **name** (required): The name of the export.
+* **description** (required): A description of the export.
+* **event**: The project or event associated with this export, eg Nepal Activation.
+* **xmin** (required): The minimum longitude coordinate.
+* **ymin** (required): The minimum latitude coordinate.
+* **xmax** (required): The maximum longitude coordinate.
+* **ymax** (required): The maximum latitude coordinate.
+* **formats** (required): One of the supported export formats ([html](http://export.hotosm.org/api/formats) or [json](http://export.hotosm.org/api/formats.json)).
     * Use the format `slug` as the value of the formats parameter, eg `formats=thematic&formats=shp`.
-* preset: One of the published preset files ([html](http://export.hotosm.org/api/configurations) or [json](http://export.hotosm.org/api/configurations.json)).
+* **preset**: One of the published preset files ([html](http://export.hotosm.org/api/configurations) or [json](http://export.hotosm.org/api/configurations.json)).
     * Use the `uid` as the value of the preset parameter, eg `preset=eed84023-6874-4321-9b48-2f7840e76257`.
     * If no preset parameter is provided, then the default [HDM](http://export.hotosm.org/api/hdm-data-model?format=json) tags will be used for the export.
-* published: `true` if this export is to be published globally, `false` otherwise.
+* **published**: `true` if this export is to be published globally, `false` otherwise.
     * Unpublished exports will be purged from the system 48 hours after they are created.
         
 ####Example JSON Request
