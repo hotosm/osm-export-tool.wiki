@@ -50,7 +50,7 @@ for an area around Dar es Salaam, Tanzania. The export will create thematic shap
 ```  
 To create an export with a default set of tags, save the example json request
 to a local file called **request.json** and run the following command from the
-directory where the file is saved. You will need an access token.
+directory where the file is saved. You will need an access token. We can provide this on request.
     
 <code>
 curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token]"
