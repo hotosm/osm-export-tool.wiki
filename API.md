@@ -65,7 +65,7 @@ Returns the following JSON array.
         },
         "published": false
     },
-...
+    ...
 ]
 ```
 
