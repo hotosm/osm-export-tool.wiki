@@ -17,12 +17,12 @@ Returns the following JSON array.
 [
     {
         "uid": "23a794ce-316e-48f1-891a-da44436dfb00",
-        "url": "http://hot.geoweb.io/api/jobs/23a794ce-316e-48f1-891a-da44436dfb00",
+        "url": "http://export.hotosm.org/api/jobs/23a794ce-316e-48f1-891a-da44436dfb00",
         "name": "Dar es Salaam",
         "description": "A description of the test export",
         "event": "",
         "created_at": "2015-10-14T13:38:26.473511Z",
-        "owner": "bjohare",
+        "owner": "the_owner",
         "extent": {
             "type": "Feature",
             "properties": {
@@ -61,7 +61,7 @@ Returns the following JSON array.
             "uid": "c5d55b6e-73c0-4c0d-87af-c4c74afb6a15",
             "name": "Africa",
             "description": "African region",
-            "url": "http://hot.geoweb.io/api/regions/c5d55b6e-73c0-4c0d-87af-c4c74afb6a15"
+            "url": "http://export.hotosm.org/api/regions/c5d55b6e-73c0-4c0d-87af-c4c74afb6a15"
         },
         "published": false
     },
