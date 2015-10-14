@@ -1,6 +1,6 @@
 ## Overview
 
-The newly redeveloped HOT Export Tool was released LIVE on the 6th October 2015. Please login to the [site](https://export.hotosm.org/en/) with your OSM username and explore some of the new functionality, such as the use of [Nominatim] (http://wiki.openstreetmap.org/wiki/Nominatim) to search for areas of interest and the [Tree Tag](http://export.hotosm.org/en/help/features#tree) to select specific features for export. The old HOT Export Tool can still be accessed through the following [link](http://old-export.hotosm.org/).
+The newly redeveloped HOT Export Tool was released LIVE on the 6th October 2015. Please login to the [site](https://export.hotosm.org/en/) with your OSM username and explore some of the new functionality, such as the use of [GeoNames] (http://www.geonames.org) to search for areas of interest and the [Tree Tag](http://export.hotosm.org/en/help/features#tree) to select specific features for export. The old HOT Export Tool can still be accessed through the following [link](http://old-export.hotosm.org/).
 
 ### Special Thanks
 
