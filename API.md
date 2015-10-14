@@ -134,3 +134,7 @@ The returned JSON has the following format:
     ...
 ]
 ```
+
+###Retrieve Export
+
+**Get** `/api/export_uid`
