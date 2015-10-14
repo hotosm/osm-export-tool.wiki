@@ -66,6 +66,18 @@ and call the Run api `/api/runs?job_uid=the_returned_uid`
 
 Returns the following JSON array.
 
+**Request parameters**
+
+* page_size: The number of results to return per page (default 10).
+* page: The page of results to return.
+
+The response will contain `Link` and `Content-Range` headers which can be used for pagination, for example:
+
+```
+Link:<http://export.hotosm.org/api/jobs.json?page=2&page_size=2>; rel="next"
+Content-Range:results 1-2/42
+```
+
 ```json
 [
     {
