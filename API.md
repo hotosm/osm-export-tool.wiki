@@ -11,6 +11,8 @@ Updates to existing exports are not supported as exports can be cloned.
 
 **GET** `/api/jobs`
 
+Returns the following JSON array.
+
 ```json
 [
     {
@@ -63,6 +65,8 @@ Updates to existing exports are not supported as exports can be cloned.
         },
         "published": false
     },
+...
+]
 ```
 
 ###Create an export
