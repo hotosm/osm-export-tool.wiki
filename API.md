@@ -6,6 +6,10 @@ Main endpoint for export creation and managment. Provides endpoints
 for creating, listing and deleting export jobs.
     
 Updates to existing jobs are not supported as exports can be cloned.
+
+**POST** `/api/jobs`
+
+###Creating a export
   
 Request data can be posted as either `application/x-www-form-urlencoded` or `application/json`.
 
