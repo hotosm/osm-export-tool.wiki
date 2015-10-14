@@ -74,8 +74,8 @@ Returns the following JSON array.
 The response will contain `Link` and `Content-Range` headers which can be used for pagination, for example:
 
 ```
-Link:<http://export.hotosm.org/api/jobs.json?page=2&page_size=2>; rel="next"
-Content-Range:results 1-2/42
+Link:<http://export.hotosm.org/api/jobs.json?page=6&page_size=2>; rel="next", <http://export.hotosm.org/api/jobs.json?page=4&page_size=2>; rel="prev"
+Content-Range: results 9-10/42
 ```
 
 ```json
