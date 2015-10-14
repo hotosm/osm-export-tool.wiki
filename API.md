@@ -142,3 +142,174 @@ The returned JSON has the following format:
 ###Retrieve Export
 
 **Get** `/api/export_uid`
+
+Return the export with the specified `uid`.
+
+```json
+{
+    "uid": "aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
+    "url": "http://hot.geoweb.io/api/jobs/aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
+    "name": "Dar es Salaam",
+    "description": "A description of the test export",
+    "event": "A HOT project or activation",
+    "created_at": "2015-10-14T12:49:18.264186Z",
+    "owner": "bjohare",
+    "exports": [
+        {
+            "uid": "317acc7d-daa8-4699-beba-b274cb59c99d",
+            "url": "http://hot.geoweb.io/api/formats/obf",
+            "slug": "obf",
+            "name": "OBF Format",
+            "description": "OSMAnd OBF"
+        },
+        {
+            "uid": "c81bab45-e0fc-4cc4-ba1e-58964b4e9fcf",
+            "url": "http://hot.geoweb.io/api/formats/shp",
+            "slug": "shp",
+            "name": "ESRI Shapefile Format",
+            "description": "Esri SHP (OSM Schema)"
+        },
+        {
+            "uid": "db68fa20-8336-4a8c-8557-a6ac7abec52e",
+            "url": "http://hot.geoweb.io/api/formats/kml",
+            "slug": "kml",
+            "name": "KML Format",
+            "description": "Google Earth KMZ"
+        },
+        {
+            "uid": "969041af-b32a-4c6b-be2f-27af5af11cce",
+            "url": "http://hot.geoweb.io/api/formats/garmin",
+            "slug": "garmin",
+            "name": "Garmin Map Format",
+            "description": "Garmin Map"
+        },
+        {
+            "uid": "77e36177-58b2-410d-8886-4e53934950f0",
+            "url": "http://hot.geoweb.io/api/formats/thematic",
+            "slug": "thematic",
+            "name": "ESRI Shapefile Format (Thematic)",
+            "description": "Esri SHP (Thematic Schema)"
+        }
+    ],
+    "configurations": [],
+    "published": false,
+    "feature_save": false,
+    "feature_pub": false,
+    "region": {
+        "uid": "c5d55b6e-73c0-4c0d-87af-c4c74afb6a15",
+        "name": "Africa",
+        "description": "African region",
+        "url": "http://hot.geoweb.io/api/regions/c5d55b6e-73c0-4c0d-87af-c4c74afb6a15"
+    },
+    "extent": {
+        "type": "Feature",
+        "properties": {
+            "uid": "aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
+            "name": "Dar es Salaam"
+        },
+        "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+                [
+                    [
+                        39.054879,
+                        -7.036697
+                    ],
+                    [
+                        39.054879,
+                        -6.610281
+                    ],
+                    [
+                        39.484149,
+                        -6.610281
+                    ],
+                    [
+                        39.484149,
+                        -7.036697
+                    ],
+                    [
+                        39.054879,
+                        -7.036697
+                    ]
+                ]
+            ]
+        }
+    },
+    "tags": [
+        {
+            "key": "building",
+            "value": "yes",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "residential",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "school",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "stadium",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "industrial",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "church",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "mosque",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "building",
+            "value": "synagogue",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon"
+            ]
+        },
+        {
+            "key": "addr:housenumber",
+            "value": "",
+            "data_model": "HDM",
+            "geom_types": [
+                "polygon",
+                "point"
+            ]
+        },
+        ...
+    ]
+}
+```
