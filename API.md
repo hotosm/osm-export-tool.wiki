@@ -64,7 +64,7 @@ and call the Run api `/api/runs?job_uid=the_returned_uid`
 
 **GET** `/api/jobs`
 
-Returns the following JSON array.
+Returns an JSON array of exports.
 
 **Request parameters**
 
@@ -77,6 +77,7 @@ The response will contain `Link` and `Content-Range` headers which can be used f
 Link:<http://export.hotosm.org/api/jobs.json?page=6&page_size=2>; rel="next", <http://export.hotosm.org/api/jobs.json?page=4&page_size=2>; rel="prev"
 Content-Range: results 9-10/42
 ```
+The returned JSON has the following format:
 
 ```json
 [
