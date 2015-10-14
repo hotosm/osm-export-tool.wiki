@@ -1,5 +1,7 @@
 ##Export API Endpoint.
 
+**POST** `/api/jobs`
+
 Main endpoint for export creation and managment. Provides endpoints
 for creating, listing and deleting export jobs.
     
