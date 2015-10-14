@@ -5,9 +5,9 @@
 Main endpoint for export creation and managment. Provides endpoints
 for creating, listing and deleting export jobs.
     
-Updates to existing jobs are not supported as exports can be cloned.
+Updates to existing exports are not supported as exports can be cloned.
 
-###Creating an export
+###Create an export
 
 **POST** `/api/jobs`
 
@@ -30,7 +30,7 @@ Request data can be posted as either `application/x-www-form-urlencoded` or `app
 * published: `true` if this export is to be published globally, `false` otherwise.
     * Unpublished exports will be purged from the system 48 hours after they are created.
         
-###Example JSON Request
+####Example JSON Request
     
 This example will create a publicly published export using the default set of HDM tags
 for an area around Dar es Salaam, Tanzania. The export will create thematic shapefile, shapefile and kml files.
