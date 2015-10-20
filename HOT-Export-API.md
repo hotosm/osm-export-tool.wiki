@@ -278,7 +278,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 
 **DELETE** `/api/job_uid`
 
-Deletes the export with the specified `job_uid`. Returns `204` if export is successfully deleted. Returns `403` if the user is not the owner of the export and does not have permission to delete it.
+Deletes the export with the specified `job_uid`. Returns `204 No Content` if export is successfully deleted. Returns `403 Forbidden` if the user is not the owner of the export and does not have permission to delete it.
 
 <code>
 curl -v -H 'Authorization: Token your_token_here' -X DELETE http://export.hotosm.org/api/jobs/job_uid
