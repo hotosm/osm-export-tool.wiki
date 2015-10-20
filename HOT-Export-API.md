@@ -1,5 +1,6 @@
 * [Create Export](#create-an-export)
 * [List Exports](#list-exports)
+* [Retrieve Export] (#retrieve-export)
 
 ##Export API Endpoint
 
