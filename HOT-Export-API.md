@@ -181,7 +181,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
             "name": "KML Format",
             "description": "Google Earth KMZ"
         },
-        `...`
+        &#8230;
     ],
     "configurations": [],
     "published": false,
