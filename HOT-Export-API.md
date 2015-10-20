@@ -268,7 +268,6 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
                 "polygon"
             ]
         },
-        *...*
     ]
 }
 ```
@@ -361,7 +360,6 @@ Provides an endpoint for querying export runs.
                     },
                     "errors": [ ]
                 },
-                ...,
         ]
     }
 ]
