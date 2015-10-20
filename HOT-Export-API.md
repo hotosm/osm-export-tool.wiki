@@ -136,7 +136,7 @@ The returned JSON has the following format:
         },
         "published": false
     },
-    '...'
+    ..
 ]
 ```
 
