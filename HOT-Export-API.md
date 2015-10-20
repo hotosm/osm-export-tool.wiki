@@ -275,3 +275,6 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 
 ###Run API
 
+**Get** `/api/runs?job_uid=a_job_uid`
+
+Provides an endpoint for querying export runs. 
