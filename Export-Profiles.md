@@ -8,3 +8,5 @@ From the main admin site, click on the `Groups` link. Click `Add Group+`. Give t
 
 From the `Export profiles` page, click on the `Home` link. Click `Users`. Click the User you want to add to the new export group. In the `Groups` section of the Users page, click on the required group in the `Available groups` selection box. Click the arrow to add the group to the users chosen groups. Ensure that the user only belongs to one Group which has an associated export profile. Click `Save`.
 
+The user should now be able to create exports up to the maximum extent for their export profile.
+
