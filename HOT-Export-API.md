@@ -1,6 +1,7 @@
 * [Create Export](#create-an-export)
 * [List Exports](#list-exports)
 * [Retrieve Export] (#retrieve-export)
+* [Delete Export](#delete-export)
 * [Retrieve Run] (#run-api)
 * [Re-run Export](#re-run-export)
 
@@ -272,6 +273,13 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
     ]
 }
 ```
+
+###Delete Export
+
+**DELETE** `/api/job_uid`
+
+Deletes the export with the specified `job_uid`. Returns `204` if export is successfully deleted. Returns `403` if the user is not the owner of the export and does not have permission to delete it.
+
 
 ###Run API
 
