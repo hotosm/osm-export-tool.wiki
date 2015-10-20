@@ -296,12 +296,12 @@ Provides an endpoint for querying export runs. Export runs for a particular job 
             "extent": {
                 "type": "Feature",
                 "properties": {
-                "uid": "94790b13-ef9f-4b87-b283-c5a00d97241d",
-                "name": "Pondok Cabe Udik"
-            },
-            "geometry": {
-                "type": "Polygon",
-                "coordinates": [
+                    "uid": "94790b13-ef9f-4b87-b283-c5a00d97241d",
+                    "name": "Pondok Cabe Udik"
+                },
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [
                         [
                             [
                             106.747799,
