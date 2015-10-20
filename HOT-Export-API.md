@@ -276,7 +276,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 
 **Get** `/api/runs?job_uid=a_job_uid`
 
-Provides an endpoint for querying export runs. 
+Provides an endpoint for querying export runs. Export runs for a particular job can be filtered by status by appending one of `COMPLETED`, `SUBMITTED`, `INCOMPLETE` or `FAILED` as the value of the `STATUS` parameter: `/api/runs?job_uid=a_job_uid&status=STATUS`
 
 ```json
 [
