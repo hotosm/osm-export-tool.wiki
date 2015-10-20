@@ -1,0 +1,1 @@
+The HOT Export Tool provides an export API which uses [Token](http://www.django-rest-framework.org/api-guide/authentication/#tokenauthentication) based authentication.
