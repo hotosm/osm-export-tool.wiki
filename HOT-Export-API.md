@@ -136,7 +136,7 @@ The returned JSON has the following format:
         },
         "published": false
     },
-    ..
+    
 ]
 ```
 
@@ -181,7 +181,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
             "name": "KML Format",
             "description": "Google Earth KMZ"
         },
-        '...'
+        `...`
     ],
     "configurations": [],
     "published": false,
