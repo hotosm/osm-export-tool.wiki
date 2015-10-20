@@ -145,6 +145,10 @@ The returned JSON has the following format:
 
 Return the export with the specified `uid`. Returns a more detailed representation than the list api.
 
+<code>
+curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token]" http://export.hotosm.org/api/jobs/aedc2fdf-35a9-4c08-956c-6089d6b2f6dd
+</code>
+
 ```json
 {
     "uid": "aedc2fdf-35a9-4c08-956c-6089d6b2f6dd",
