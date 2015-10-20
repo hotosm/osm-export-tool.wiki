@@ -329,7 +329,6 @@ Provides an endpoint for querying export runs.
             }
         },
         "tasks": [
-                ...,
                 {
                     "uid": "11efdd53-00ad-4f1e-8866-65a5870e4e76",
                     "url": "http://export.hotosm.org/api/tasks/11efdd53-00ad-4f1e-8866-65a5870e4e76.json",
