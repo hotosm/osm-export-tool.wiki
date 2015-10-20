@@ -70,7 +70,7 @@ and use the [Run API](#run-api). See [Retrieve Export API](#retrieve-export) for
 
 **GET** `/api/jobs`
 
-Returns an JSON array of exports.
+Returns a JSON array of exports.
 
 **Request parameters**
 
