@@ -2,7 +2,7 @@
 * [List Exports](#list-exports)
 * [Retrieve Export] (#retrieve-export)
 * [Retrieve Run] (#run-api)
-* [Re-run Export](#rerun-export)
+* [Re-run Export](#re-run-export)
 
 ##Export API Endpoint
 
