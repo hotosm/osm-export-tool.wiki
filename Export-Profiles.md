@@ -2,3 +2,5 @@ The HOT Export Tool allows site administrators to create `Export Profiles` for d
 
 1. Create a user `Group` to associate with the new `Export Profile`.
 
+From the main admin site, click on the `Groups` link. Click `Add Group+`. Give the new group a new name, eg **AdminGroup** and click `Save`.
+
