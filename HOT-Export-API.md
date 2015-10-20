@@ -340,11 +340,11 @@ Provides an endpoint for querying export runs.
                     "finished_at": "2015-10-20T09:07:44.163Z",
                     "duration": "0:00:00.644521",
                     "result": {
-                    "filename": "pondok_cabe_udik.pbf",
-                    "size": "0.004 MB",
-                    "url": "http://export.hotosm.org/downloads/ec6e8d9c-8504-4c21-aa0d-34c063693e00/pondok_cabe_udik.pbf"
+                        "filename": "pondok_cabe_udik.pbf",
+                        "size": "0.004 MB",
+                        "url": "http://export.hotosm.org/downloads/ec6e8d9c-8504-4c21-aa0d-34c063693e00/pondok_cabe_udik.pbf"
                     },
-                    errors: [ ]
+                    "errors": [ ]
                 },
                 {
                     "uid": "a921dbc0-88a7-4c71-a579-9ef2bdc4e3b5",
@@ -361,7 +361,7 @@ Provides an endpoint for querying export runs.
                     },
                     "errors": [ ]
                 },
-                '...',
+                "...",
         ]
     }
 ]
