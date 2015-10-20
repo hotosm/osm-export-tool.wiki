@@ -276,7 +276,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 
 ###Delete Export
 
-**DELETE** `/api/job_uid`
+**DELETE** `/api/jobs/job_uid`
 
 Deletes the export with the specified `job_uid`. Returns `204 No Content` if export is successfully deleted. Returns `403 Forbidden` if the user is not the owner of the export and does not have permission to delete it.
 
