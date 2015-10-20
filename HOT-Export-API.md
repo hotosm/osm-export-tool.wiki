@@ -2,6 +2,7 @@
 * [List Exports](#list-exports)
 * [Retrieve Export] (#retrieve-export)
 * [Retrieve Run] (#run-api)
+* [Re-run Export](#rerun-export)
 
 ##Export API Endpoint
 
@@ -363,3 +364,9 @@ Provides an endpoint for querying export runs. Export runs for a particular job 
     }
 ]
 ```
+
+###Re-run export
+
+**GET** `/api/rerun?job_uid=a_job_uid`
+
+Re-runs an export job for the given `job_uid`. Returns json as per the [Run API](#run-api) above.
