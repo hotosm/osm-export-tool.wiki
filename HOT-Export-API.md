@@ -18,7 +18,7 @@ Updates to existing exports are not supported as exports can be cloned.
 
 **POST** `/api/jobs`
 
-Request data can be posted as either `application/x-www-form-urlencoded` or `application/json`.
+Request data can be posted as either `application/x-www-form-urlencoded` or `application/json`. Returns `202 Accepted` if the request is correct.
 
 **Request parameters**:
     
