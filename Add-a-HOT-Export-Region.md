@@ -11,7 +11,7 @@ To verify that the Region has been added, go to the HOT Export Tool [create expo
 If a region is deleted, existing export jobs assigned to that region will no longer be deleted, however they will not have a region assigned to them. In the admin interface a new region can be assigned to exports by using the *'Assign a region to the selected exports'* custom admin action. From the admin home page, click on the 'Jobs' link. Select the export jobs which need to be assigned to a new region. Select *'Assign a region to the selected exports.'* and click go. On the following screen select the export region to assign and click 'Update Regions'. 
 
 When adding a region which supersedes an existing region a possible workflow might be:
-* Create the new region.
-* Search for all jobs in the admin interface which belong to the old region.
-* Re-assign the selected exports to the new region.
-* Delete the old region.
+1. Create the new region.
+2. Search for all jobs in the admin interface which belong to the old region.
+3. Re-assign the selected exports to the new region.
+4. Delete the old region.
