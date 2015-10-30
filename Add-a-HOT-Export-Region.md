@@ -12,6 +12,9 @@ If a region is deleted, existing export jobs assigned to that region will no lon
 
 When adding a region which supersedes an existing region a possible workflow might be:
 1. Create the new region.
+
 2. Search for all jobs in the admin interface which belong to the old region.
+
 3. Re-assign the selected exports to the new region.
+
 4. Delete the old region.
