@@ -5,3 +5,7 @@ On the map, the 'Add Polygon' tool is preselected. To add the region extent, cli
 The region extent can be modified by clicking on the 'modify polygon' tool. Click on the region polygon. The vertices of the polygon will become visible and can be dragged to new positions to modify the shape of the polygon. As the polygon is modified, new vertices are added. Once you're happy with the new region polygon, click 'Save'.
 
 To verify that the Region has been added, go to the HOT Export Tool [create export](http://export.hotosm.org/exports/create) page. You should be able to see the new region on the map.
+
+##Deleting Regions
+
+If a region is deleted, existing export jobs assigned to that region will no longer be deleted, however they will not have a region assigned to them. In the admin interface a new region can be assigned to exports by using the 'Assign a region to the selected export' custom admin action. From the admin home page, click on the 'Jobs' link. Select the export jobs which need to be assigned to a new region
