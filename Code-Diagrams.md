@@ -1,1 +1,1 @@
-![Diagram](wiki/images/packages.png)
+![](images/packages.png)
