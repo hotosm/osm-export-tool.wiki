@@ -1,10 +1,10 @@
 # Export Tool Wiki
 
-## What is this wiki for?
+## What Is This Wiki For?
 
 This wiki contains content mainly of interest to developers and contributors to the [Export Tool](http://export.hotosm.org/en/) project. For more information on how to use the tool itself to export customised OpenStreetMap data, please visit the [Help](http://export.hotosm.org/en/help) page on the Export Tool.
 
-## Developer documentation
+## Developer Documentation
 
 This section links to pages that will help you get started as a developer in the Export Tool project. Please read the documentation carefully and provide fixes if you find outdated or inaccurate material.
 
@@ -22,28 +22,27 @@ The release management process is documented here:
 * Preparing a test build
 * Preparing a release
 
-For internationalisation and translation to your language, you can check here:
+For internationalisation and translation to your language:
 
 * Internationalisation
 
-# Project milestones
+# Project Milestones
 
-The planning for Export Tool future releases and features is done on the [github milestones page](https://github.com/hotosm/osm-export-tool2/milestones).
+The planning for Export Tool future releases and features is done on the github [milestones](https://github.com/hotosm/osm-export-tool2/milestones)page.
 
-We also maintain a [features wish list](Features-wish-list) where you can 'brain dump' any ideas about things you would like to see in Export Tool in the future.
+# Feature Wish List
 
-We also maintain a more [generalized roadmap](inasafe-roadmap) for the project which outlines our high-level, long term goals.
+Please add any ideas about things you would like to see in Export Tool in the future as an [issue](https://github.com/hotosm/osm-export-tool2/issues) and add the 'Feature Request' label.
 
-## Guidelines
+## Version History
 
-* [Guidelines for this wiki](Wiki-Guidelines)
-* [How to write an RFC](How-to-write-an-RFC)
-* [SCRUM Guidelines](SCRUM-In-InaSAFE)
-* [Team Responsibilities](InaSAFE-Team-Responsibilities)
+* [Version 1]()
+* [Version 2]()
+* [Version 3]()
 
 ## Services
 
-Please see the [Service Directory](Service-Directory) for a complete list of hosted web services associated with the Export Tool project.
+* Humanitarian Data Exchange
 
 ## Thanks
 
