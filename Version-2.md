@@ -1,5 +1,3 @@
-## Version 2
-
 There have been many requests from the community for improved downloading of OpenStreetMap (OSM) data through the Humanitarian OpenStreetMap Team (HOT) Export Tool. A generous grant from the Hewlett Foundation has now provided funding making it possible to develop and re-write the tool in Python following the Django framework in order to address key issues identified and listed in the [hot-exports](https://github.com/hotosm/hot-exports/issues?q=is%3Aopen+is%3Aissue+label%3Amust) repository. 
 
 [Issue Waffle Board](https://waffle.io/hotosm/osm-export-tool2)
