@@ -26,19 +26,19 @@ For internationalisation and translation to your language:
 
 * Internationalisation
 
-# Project Milestones
+## Milestones
 
-The planning for Export Tool future releases and features is done on the github [milestones](https://github.com/hotosm/osm-export-tool2/milestones)page.
-
-# Feature Wish List
-
-Please add any ideas about things you would like to see in Export Tool in the future as an [issue](https://github.com/hotosm/osm-export-tool2/issues) and add the 'Feature Request' label.
+The planning for Export Tool future releases and features is done on the github [milestones](https://github.com/hotosm/osm-export-tool2/milestones) page.
 
 ## Version History
 
 * [Version 1]()
 * [Version 2]()
 * [Version 3]()
+
+## Feature Requests
+
+Please add any ideas about things you would like to see in Export Tool in the future as an [issue](https://github.com/hotosm/osm-export-tool2/issues) and add the 'Feature Request' label.
 
 ## Services
 
