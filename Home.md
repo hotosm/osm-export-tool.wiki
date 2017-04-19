@@ -32,9 +32,9 @@ The planning for Export Tool future releases and features is done on the github 
 
 ## Version History
 
-* [Version 1]()
-* [Version 2]()
-* [Version 3]()
+* [Version 1](https://github.com/hotosm/hot-exports)
+* [Version 2](https://github.com/hotosm/osm-export-tool2/wiki/Version-2)
+* [Version 3](https://github.com/hotosm/osm-export-tool2/wiki/Version-3)
 
 ## Feature Requests
 
