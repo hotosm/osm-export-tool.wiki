@@ -1,7 +1,5 @@
 # Export Tool Wiki
 
-## What Is This Wiki For?
-
 This wiki contains content mainly of interest to developers and contributors to the [Export Tool](http://export.hotosm.org/en/) project. For more information on how to use the tool itself to export customised OpenStreetMap data, please visit the [Help](http://export.hotosm.org/en/help) page on the Export Tool.
 
 ## Developer Documentation
