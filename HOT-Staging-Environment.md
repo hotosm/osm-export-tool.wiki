@@ -4,7 +4,7 @@ An Overpass instance w/ metadata (but no museum) is running out of Docker on `:6
 
 ## Hardware
 
-It's hosted on an Azure __ (A?) VM (4 cores, 13GB RAM).
+It's hosted on an Azure Standard_DS3_v2 VM (4 cores, 13GB RAM).
 
 There are 2 extra disks:
 
