@@ -1,8 +1,8 @@
 * [Create Export](#create-an-export)
 * [List Exports](#list-exports)
-* [Retrieve Export] (#retrieve-export)
+* [Retrieve Export](#retrieve-export)
 * [Delete Export](#delete-export)
-* [Retrieve Run] (#run-api)
+* [Retrieve Run](#run-api)
 * [Re-run Export](#re-run-export)
 
 ## Export API Endpoint
