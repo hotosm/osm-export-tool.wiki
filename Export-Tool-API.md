@@ -5,7 +5,7 @@
 * [Retrieve Run] (#run-api)
 * [Re-run Export](#re-run-export)
 
-##Export API Endpoint
+## Export API Endpoint
 
 `/api/jobs`
 
@@ -14,7 +14,7 @@ for creating, listing and deleting export jobs.
     
 Updates to existing exports are not supported as exports can be cloned.
 
-###Create an export
+### Create an export
 
 **POST** `/api/jobs`
 
@@ -37,7 +37,7 @@ Request data can be posted as either `application/x-www-form-urlencoded` or `app
 * **published**: `true` if this export is to be published globally, `false` otherwise.
     * Unpublished exports will be purged from the system 48 hours after they are created.
         
-####Example JSON Request
+#### Example JSON Request
     
 This example will create a publicly published export using the default set of HDM tags
 for an area around Dar es Salaam, Tanzania. The export will create thematic shapefile, shapefile and kml files.
@@ -67,7 +67,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 To monitor the resulting export `Run` retrieve the `uid` value from the returned json
 and use the [Run API](#run-api). See [Retrieve Export API](#retrieve-export) for example of return format.
 
-###List exports
+### List exports
 
 **GET** `/api/jobs`
 
@@ -142,7 +142,7 @@ The returned JSON has the following format:
 ]
 ```
 
-###Retrieve Export
+### Retrieve Export
 
 **Get** `/api/export_uid`
 
@@ -274,7 +274,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Token [your token
 }
 ```
 
-###Delete Export
+### Delete Export
 
 **DELETE** `/api/jobs/job_uid`
 
@@ -284,7 +284,7 @@ Deletes the export with the specified `job_uid`. Returns `204 No Content` if exp
 curl -v -H 'Authorization: Token your_token_here' -X DELETE http://export.hotosm.org/api/jobs/job_uid
 </code>
 
-###Run API
+### Run API
 
 **Get** `/api/runs?job_uid=a_job_uid`
 
@@ -376,7 +376,7 @@ Provides an endpoint for querying export runs. Export runs for a particular job 
 ]
 ```
 
-###Re-run export
+### Re-run export
 
 **GET** `/api/rerun?job_uid=a_job_uid`
 
